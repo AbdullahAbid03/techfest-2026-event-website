@@ -1,0 +1,207 @@
+* {
+    box-sizing: border-box;
+}
+header{
+    background-color: #102a43;
+    color: white;
+    padding: 20px;
+    text-align: left;
+   
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #becfe48c;
+    
+}
+
+
+/* Navigation bar */
+nav {
+    background-color: #102a43;
+    padding: 20px;
+    text-align: left;
+}
+
+/* Rounded navigation buttons */
+nav a {
+    display: inline-block;
+    background-color: #0077b6;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    margin: 5px 8px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+    background-color: #ffd166;
+    color: #102a43;
+    transform: translateY(-3px);
+}
+section {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0px;
+    padding: 25px;
+}
+
+img {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+}
+video {
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+}
+h2 {
+    color: #102a43;
+    
+}
+h1 {
+    color: #fbfbfb;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+ul, ol, dl {
+    text-align: left;
+}
+
+blockquote {
+    border-left: 4px solid #102a43;
+    padding: 10px 20px;
+    margin: 20px 0;
+    font-style: italic;
+    background-color: rgb(71, 38, 38);
+    color: #ddd;
+}
+p {
+    text-align: justify;
+    font-size: medium;
+    font-family: sans-serif;
+}
+
+#card {
+    background-color: rgb(121, 179, 238);
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    
+}
+
+/* Schedule table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #243b53;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eaf2f8;
+}
+
+/*registration*/
+form button{
+    width: 150px;
+    height: 48px;
+    padding: 10px;
+    margin: 10px 8px 10px 0;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #0077b6;
+    border: #0077b6;
+    color: #eaf2f8;
+    border-radius: 15px;
+    cursor: pointer;
+}
+form button:hover{
+    padding:12px 28px;
+    transform: translateY(-3px);
+    background-color: #ffd166;
+}
+
+label{
+    font-weight: bold;
+    font-family: sans-serif;
+    display: inline-block;
+   
+}
+
+fieldset {
+    border: 2px solid #0077b6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+    
+}
+
+legend{
+    color:darkblue;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 0 10px;
+}
+    
+
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    margin-top: 5px;
+    
+}
+
+input[type="checkbox"] {
+    width: auto;
+    cursor: pointer;
+}
+
+.radio{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.radio input[type="radio"]{
+    width: auto;
+    margin: 0;
+}
+.radio label {
+    font-weight: bold;
+    cursor: pointer;
+}
