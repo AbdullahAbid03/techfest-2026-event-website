@@ -1,6 +1,6 @@
 # techfest-2026-event-website
 A multi-page technology event website built using HTML5 and CSS3.
-
+JUST FRONTEND
 # TechFest 2026 – Event Website
 
 A responsive multi-page event website developed using **HTML5 and CSS3** for a fictional technology festival called TechFest 2026.
